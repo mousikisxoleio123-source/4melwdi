@@ -1,0 +1,158 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('Photos/unnamed (34).png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    min-height: 100vh;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 100px;
+    height: auto;
+    z-index: 1000;
+}
+
+h1 {
+    margin: 20px 0;
+    text-align: center;
+    color: #333;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#card-1 {
+    background-color: #e6f7ff;
+    box-shadow: 0 4px 8px rgba(0, 100, 255, 0.1);
+}
+
+#card-2 {
+    background-color: #fff0e6;
+    box-shadow: 0 4px 8px rgba(255, 120, 0, 0.1);
+}
+
+#card-3 {
+    background-color: #f0ffe6;
+    box-shadow: 0 4px 8px rgba(0, 200, 0, 0.1);
+}
+
+#card-4 {
+    background-color: #e6e6fa;
+    box-shadow: 0 4px 8px rgba(138, 43, 226, 0.1);
+}
+
+h2 {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.main-button {
+    background-color: #add8e6;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.main-button:hover {
+    transform: scale(1.05);
+    background-color: #87ceeb;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.option-button {
+    color: #333;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+    border: none;
+}
+
+/* Ειδικότητα: Ορίζει τα χρώματα των κουμπιών ανά κάρτα */
+#card-1 .options .option-button:nth-child(1) { background-color: #83b6c5; }
+#card-1 .options .option-button:nth-child(2) { background-color: #f7b764; }
+#card-1 .options .option-button:nth-child(3) { background-color: #add8e6; }
+#card-1 .options .option-button:nth-child(4) { background-color: #f0e68c; }
+
+#card-2 .options .option-button:nth-child(1) { background-color: #e8a09a; }
+#card-2 .options .option-button:nth-child(2) { background-color: #fce883; }
+#card-2 .options .option-button:nth-child(3) { background-color: #b9d8aa; }
+#card-2 .options .option-button:nth-child(4) { background-color: #f19f60; }
+
+#card-3 .options .option-button:nth-child(1) { background-color: #add8e6; }
+#card-3 .options .option-button:nth-child(2) { background-color: #c091ad; }
+#card-3 .options .option-button:nth-child(3) { background-color: #f7b764; }
+#card-3 .options .option-button:nth-child(4) { background-color: #fce883; }
+
+#card-4 .options .option-button:nth-child(1) { background-color: #d1b8c8; }
+#card-4 .options .option-button:nth-child(2) { background-color: #f6e1d3; }
+#card-4 .options .option-button:nth-child(3) { background-color: #82a88a; }
+#card-4 .options .option-button:nth-child(4) { background-color: #f19f60; }
+
+/* Ειδικότητα: Αυτό το χρώμα θα υπερισχύσει των παραπάνω */
+.option-button.wrong {
+    background-color: #f8d7da !important;
+    border-color: #f5c6cb;
+}
+
+.option-button:hover {
+    filter: brightness(0.95);
+}
+
+.option-button.active {
+    border: 2px solid;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    /* Δημιουργεί ένα πιο σκούρο περίγραμμα με βάση το χρώμα του κουμπιού */
+    border-color: rgba(0, 0, 0, 0.2); 
+}
+
+.main-button.active {
+    border: 2px solid rgba(0, 0, 0, 0.2); 
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.card.active {
+    border: 2px solid #007bff;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+.card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
